@@ -1,0 +1,63 @@
+{
+  "books": [
+    {
+      "id": "1",
+      "title": "Atomic Habits",
+      "author": "James Clear",
+      "genre": "Self Help",
+      "available": true,
+      "borrowDate": null
+    },
+    {
+      "id": "2",
+      "title": "Clean Code",
+      "author": "Robert Martin",
+      "genre": "Programming",
+      "available": false,
+      "borrowDate": "2026-03-08T15:53:13.554Z"
+    },
+    {
+      "id": "3",
+      "title": "The Alchemist",
+      "author": "Paulo Coelho",
+      "genre": "Fiction",
+      "available": true
+    },
+    {
+      "id": "4",
+      "title": "Deep Work",
+      "author": "Cal Newport",
+      "genre": "Productivity",
+      "available": true
+    },
+    {
+      "id": "5",
+      "title": "Thinking Fast and Slow",
+      "author": "Daniel Kahneman",
+      "genre": "Psychology",
+      "available": true
+    },
+    {
+      "id": "6",
+      "title": "Rich Dad Poor Dad",
+      "author": "Robert Kiyosaki",
+      "genre": "Finance",
+      "available": true
+    },
+    {
+      "id": "7",
+      "title": "The Pragmatic Programmer",
+      "author": "Andrew Hunt",
+      "genre": "Programming",
+      "available": true
+    },
+    {
+      "id": "8",
+      "title": "The Power of Habit",
+      "author": "Charles Duhigg",
+      "genre": "Self Help",
+      "available": true
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

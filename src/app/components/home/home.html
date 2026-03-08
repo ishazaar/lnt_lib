@@ -1,0 +1,61 @@
+<div class="catalogue-container">
+
+<!-- LEFT SIDE -->
+<div class="book-section">
+
+<h2>Library Catalogue</h2>
+
+<input
+type="text"
+placeholder="Search books..."
+[(ngModel)]="searchText"
+(input)="searchBooks()"
+class="search-box"
+/>
+
+<div class="book-grid">
+
+<div class="book-card" *ngFor="let book of filteredBooks">
+
+<img src="https://picsum.photos/150/220" />
+
+<h4>{{book.title}}</h4>
+
+<p>{{book.author}}</p>
+
+<span
+[ngClass]="book.available ? 'available':'unavailable'">
+
+{{book.available ? 'Available':'Unavailable'}}
+
+</span>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- RIGHT SIDEBAR -->
+<div class="sidebar">
+
+<h3>My Library</h3>
+
+<ul>
+<li>Login</li>
+<li>Join Online</li>
+<li>My Saved List</li>
+<li>Request Book</li>
+</ul>
+
+<h3>What's New</h3>
+
+<ul>
+<li>Recently reviewed</li>
+<li>New books</li>
+<li>New audiobooks</li>
+</ul>
+
+</div>
+
+</div>

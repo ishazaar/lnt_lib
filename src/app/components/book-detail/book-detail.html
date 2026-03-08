@@ -1,0 +1,31 @@
+<h2 mat-dialog-title>{{data.title}}</h2>
+
+<mat-dialog-content>
+
+<img src="https://picsum.photos/200/300" class="cover"/>
+
+<p><b>Author:</b> {{data.author}}</p>
+
+<p><b>Genre:</b> {{data.genre}}</p>
+
+<p>
+<b>Status:</b>
+
+<span
+[ngClass]="data.available ? 'available':'unavailable'">
+
+{{data.available ? 'Available':'Unavailable'}}
+
+</span>
+
+</p>
+
+</mat-dialog-content>
+
+<mat-dialog-actions>
+
+<button mat-button mat-dialog-close>
+Close
+</button>
+
+</mat-dialog-actions>

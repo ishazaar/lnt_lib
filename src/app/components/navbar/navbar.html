@@ -1,0 +1,27 @@
+<mat-toolbar class="navbar">
+
+  <!-- Logo -->
+  <div class="logo">
+    📚 Library
+  </div>
+
+  <!-- Navigation -->
+  <a mat-button routerLink="/">Home</a>
+  <a mat-button routerLink="/books">Books</a>
+  <a mat-button routerLink="/borrow">Borrow</a>
+  <a mat-button routerLink="/return">Return</a>
+
+  <span class="spacer"></span>
+ 
+  <!-- User menu -->
+  <button mat-icon-button [matMenuTriggerFor]="menu">
+    <mat-icon>account_circle</mat-icon>
+  </button>
+
+  <mat-menu #menu="matMenu">
+    <button mat-menu-item>Login</button>
+    <button mat-menu-item>Register</button>
+    <button mat-menu-item>My Books</button>
+  </mat-menu>
+
+</mat-toolbar>

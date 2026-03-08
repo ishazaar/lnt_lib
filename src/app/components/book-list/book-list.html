@@ -1,0 +1,71 @@
+<div class="catalogue">
+
+<h2>Library Catalogue</h2>
+
+<!-- DASHBOARD -->
+<div class="stats">
+
+<div class="card">
+<h3>Total Books</h3>
+<p>{{totalBooks}}</p>
+</div>
+
+<div class="card">
+<h3>Available</h3>
+<p>{{availableBooks}}</p>
+</div>
+
+<div class="card">
+<h3>Borrowed</h3>
+<p>{{borrowedBooks}}</p>
+</div>
+
+</div>
+
+<!-- SEARCH + FILTER -->
+
+<div class="controls">
+
+<input
+type="text"
+placeholder="Search books..."
+[(ngModel)]="searchText"
+(input)="filterBooks()"
+/>
+
+<select [(ngModel)]="genreFilter" (change)="filterBooks()">
+
+<option value="">All Genres</option>
+<option value="Programming">Programming</option>
+<option value="Fiction">Fiction</option>
+<option value="Finance">Finance</option>
+<option value="Self Help">Self Help</option>
+
+</select>
+
+</div>
+
+<!-- BOOK GRID -->
+
+<div class="grid">
+
+<div class="book-card" *ngFor="let book of filteredBooks">
+
+<img src="https://picsum.photos/150/220?random={{book.id}}" />
+
+<h3>{{book.title}}</h3>
+
+<p>{{book.author}}</p>
+
+<span
+[ngClass]="book.available ? 'available':'unavailable'">
+
+{{book.available ? 'Available':'Unavailable'}}
+
+</span>
+
+</div>
+
+</div>
+
+</div>

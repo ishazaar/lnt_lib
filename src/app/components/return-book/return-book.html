@@ -1,0 +1,57 @@
+<mat-card class="form-card">
+
+<h2>Return Book</h2>
+
+<form #returnForm="ngForm" (ngSubmit)="submitForm()">
+
+<mat-form-field appearance="outline">
+
+<mat-label>Book ID</mat-label>
+
+<input
+matInput
+name="bookId"
+[(ngModel)]="bookId"
+required
+#id="ngModel">
+
+<mat-error *ngIf="id.invalid && id.touched">
+
+Book ID is required
+
+</mat-error>
+
+</mat-form-field>
+
+
+<mat-form-field appearance="outline">
+
+<mat-label>Email</mat-label>
+
+<input
+matInput
+name="email"
+[(ngModel)]="email"
+required
+email
+#mail="ngModel">
+
+<mat-error *ngIf="mail.invalid && mail.touched">
+
+Valid email required
+
+</mat-error>
+
+</mat-form-field>
+
+
+<button mat-raised-button color="accent"
+[disabled]="returnForm.invalid">
+
+Return Book
+
+</button>
+
+</form>
+
+</mat-card>

@@ -1,0 +1,56 @@
+<mat-card class="form-card">
+
+<h2>Borrow Book</h2>
+
+<form [formGroup]="borrowForm" (ngSubmit)="submitForm()">
+
+<mat-form-field appearance="outline">
+<mat-label>Book ID</mat-label>
+<input matInput formControlName="bookId">
+
+<mat-error *ngIf="borrowForm.controls['bookId'].hasError('required')">
+Book ID is required
+</mat-error>
+
+</mat-form-field>
+
+
+<mat-form-field appearance="outline">
+<mat-label>Email</mat-label>
+<input matInput formControlName="email">
+
+<mat-error *ngIf="borrowForm.controls['email'].hasError('required')">
+Email required
+</mat-error>
+
+<mat-error *ngIf="borrowForm.controls['email'].hasError('email')">
+Invalid email format
+</mat-error>
+
+</mat-form-field>
+
+
+<mat-form-field appearance="outline">
+<mat-label>Phone</mat-label>
+<input matInput formControlName="phone">
+
+<mat-error *ngIf="borrowForm.controls['phone'].hasError('required')">
+Phone number required
+</mat-error>
+
+<mat-error *ngIf="borrowForm.controls['phone'].hasError('pattern')">
+Invalid phone number
+</mat-error>
+
+</mat-form-field>
+
+<button mat-raised-button color="primary" type="submit"
+[disabled]="borrowForm.invalid">
+
+Borrow Book
+
+</button>
+
+</form>
+
+</mat-card>
